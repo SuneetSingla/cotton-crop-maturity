@@ -1,0 +1,19 @@
+# Python
+__pycache__/
+*.pyc
+*.pyo
+*.pyd
+.env
+myenv/
+
+# Data (optional if large)
+data/raw/
+data/raw_test/
+
+# Model checkpoints (keep only best if large)
+*.pth
+*.pt
+
+# OS
+.DS_Store
+Thumbs.db
